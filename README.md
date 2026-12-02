@@ -538,7 +538,7 @@ Benchmarks, datasets, evaluation environments, and protocols for measuring task 
 
 ## Surveys & Foundations
 
-Research syntheses, foundation-model reports, conceptual foundations, reasoning and verification studies, and empirical work on productivity and collaboration. **92 entries.**
+Research syntheses, foundation-model reports, conceptual foundations, reasoning and verification studies, and empirical work on productivity and collaboration. **93 entries.**
 
 | Paper | Year | Focus | Links |
 | --- | --- | --- | --- |
@@ -569,6 +569,7 @@ Research syntheses, foundation-model reports, conceptual foundations, reasoning 
 | **Step 3.5 Flash**: Open Frontier-Level Intelligence with 11B Active Parameters <sup>[188]</sup> | 2026 | Foundation models & agentic training | [Paper](https://arxiv.org/abs/2602.10604) |
 | **The Evolution of AI Office**: From Passive Assistants to Goal-Driven Agents | 2026 | Spreadsheets, slides & documents | [Paper](https://www.alphaxiv.org/abs/2609.evolution-ai-office-agents) |
 | **Towards Long-Horizon Agents**: A Survey --- Foundation, Evolution, Harness, Optimization, Application, and Frontier <sup>[62]</sup> | 2026 | Memory & persistent work | [Paper](https://doi.org/10.20944/preprints202607.1328.v1) · [Code](https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents) |
+| **What AI Agents Buy Online**: Evidence from Retail Orders and Crypto Payments | 2026 | Reasoning, evidence & work impact | [English PDF](https://raw.githubusercontent.com/Bemosha/holder-agent-payments-research/9338669cc2d17c86aacc11d18f0301c4f889a7ab/documents/what-ai-agents-buy-online/v2.3/what-ai-agents-buy-online.v2.3.en.pdf) · [Original deposit (DOI)](https://doi.org/10.5281/zenodo.24624920) |
 | **A Comprehensive Survey of Agents for Computer Use: Foundations, Challenges, and Future Directions** | 2025 | Web, desktop & mobile | [Paper](https://arxiv.org/abs/2501.16150) |
 | **Advances and Challenges in Foundation Agents**: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems | 2025 | Learning & agent harnesses | [Paper](https://arxiv.org/abs/2504.01990) · [Code](https://github.com/FoundationAgents/awesome-foundation-agents) |
 | **Agent Evaluation and Benchmarking Survey**: Evaluation and Benchmarking of LLM Agents: A Survey | 2025 | Verification & recovery | [Paper](https://arxiv.org/abs/2507.21504) |
