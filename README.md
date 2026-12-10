@@ -340,7 +340,7 @@ Agents, learning methods, training environments, and runtime systems for produci
 
 ## Benchmarks & Evaluation
 
-Benchmarks, datasets, evaluation environments, and protocols for measuring task completion, work quality, reliability, and cost. **191 entries.**
+Benchmarks, datasets, evaluation environments, and protocols for measuring task completion, work quality, reliability, and cost. **192 entries.**
 
 | Paper | Year | Focus | Links |
 | --- | --- | --- | --- |
@@ -395,6 +395,7 @@ Benchmarks, datasets, evaluation environments, and protocols for measuring task 
 | **MBABench**: Evaluating LLM Agents on End-to-End Spreadsheet Tasks in Finance | 2026 | Spreadsheets, slides & documents | [Paper](https://arxiv.org/abs/2605.22664) |
 | **MCP-Atlas**: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers <sup>[307]</sup> | 2026 | Tools & business workflows | [Paper](https://arxiv.org/abs/2602.00933) · [Publication](https://neurips.cc/virtual/2026/poster/139650) · [Code](https://github.com/scaleapi/mcp-atlas) · [Data](https://huggingface.co/datasets/ScaleAI/MCP-Atlas) |
 | **MCP-Bench**: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers <sup>[124]</sup> | 2026 | Tools & business workflows | [Paper](https://arxiv.org/abs/2508.20453) · [Code](https://github.com/Accenture/mcp-bench) · [Publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9e4b14eb6f16fe7b5818a8d633a0606a-Abstract-Conference.html) · [Cited edition](https://proceedings.iclr.cc/paper_files/paper/2026/file/9e4b14eb6f16fe7b5818a8d633a0606a-Paper-Conference.pdf) |
+| **MerchantBench**: Benchmarking LLM Agents for Long-Term Coherence in E-Commerce Operations | 2026 | Tools & business workflows | [Paper](https://arxiv.org/abs/2607.28956) · [Code](https://github.com/KhanCold/merchantbench) |
 | **Odysseys**: Benchmarking Web Agents on Realistic Long Horizon Tasks <sup>[310]</sup> | 2026 | Web, desktop & mobile | [Paper](https://arxiv.org/abs/2604.24964) · [Website](https://odysseysbench.com/) |
 | **Office Comprehension Benchmark** | 2026 | Reasoning, evidence & work impact | [Paper](https://arxiv.org/abs/2607.01245) · [Code](https://github.com/microsoft/OfficeComprehensionBench) · [Data](https://huggingface.co/datasets/microsoft/OfficeComprehensionBenchmark) |
 | **OfficeEval**: Mind the Gap: Can Frontier LLMs Pass a Standardized Office Proficiency Exam? | 2026 | Workspaces & occupational work | [Paper](https://arxiv.org/abs/2606.10956) |
