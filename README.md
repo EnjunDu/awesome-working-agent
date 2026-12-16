@@ -639,7 +639,7 @@ Research syntheses, foundation-model reports, conceptual foundations, reasoning 
 
 ## Resources
 
-Official product pages, engineering reports, documentation, evaluation infrastructure, and project resources. These entries are excluded from the research-paper count. **59 entries.**
+Official product pages, engineering reports, documentation, evaluation infrastructure, and project resources. These entries are excluded from the research-paper count. **60 entries.**
 
 | Resource | Year | Focus | Links |
 | --- | --- | --- | --- |
@@ -688,6 +688,7 @@ Official product pages, engineering reports, documentation, evaluation infrastru
 | **New Tools for Building Agents** | 2025 | Learning & agent harnesses | [Source](https://openai.com/index/new-tools-for-building-agents/) |
 | **NotebookLM: AI-Powered Research and Note-Taking** | 2023 | Workspaces & occupational work | [Source](https://notebooklm.google.com/) |
 | **OpenCode: The Open-Source Coding Agent** | 2025 | Workspaces & occupational work | [Source](https://opencode.ai/) |
+| **Orkas OfficeWorker**: Local-First Office Workflows | 2026 | Spreadsheets, slides & documents | [Source](https://orkas.ai/agents/office-worker/?source=gh_working_agent&lang=en) · [Code](https://github.com/Orkas-AI/Orkas) |
 | **PinchBench** | 2026 | Workspaces & occupational work | [Source](https://github.com/pinchbench/skill) |
 | **PptxGenJS Documentation** | 2016 | Learning & agent harnesses | [Source](https://gitbrent.github.io/PptxGenJS/) |
 | **Quadratic: The AI Spreadsheet** | 2023 | Workspaces & occupational work | [Source](https://www.quadratichq.com/) |
